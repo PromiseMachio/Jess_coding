@@ -1,0 +1,171 @@
+*{
+    margin: 0;
+    margin-bottom: 2rem;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f1f199;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+nav {
+    flex: 1;
+    text-align: right;
+}
+nav ul {
+    display: inline-block;
+    list-style-type: none;
+}
+nav ul li {
+    display: inline-block;
+    margin-right: 20px;
+}
+a{
+    text-decoration: none;
+    color: #555;
+}
+
+p{
+    color: #555;
+}
+
+.container{
+    max-width: 1300px;
+    margin: auto;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+.row span{
+    color: pink;
+    width: 100px;
+}
+.row{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.col-1{
+    flex-basis: 50%;
+    min-width: 300px;
+}
+.col-1 img{
+    max-width: 100%;
+    padding: 50px 0;
+    box-shadow: 0 0 20px 10px rgba(255, 255, 224, 0.5);
+}
+.col-1 h1{
+    font-size: 50px;
+    line-height: 60px;
+    margin: 25px 0;
+}
+.btn{
+    display: inline-block;
+    background: #ff523b;
+    color: #fff;
+    padding: 8px 30px;
+    margin: 30px 0;
+    border-radius: 30px;
+    transition: background 0.5s;
+}
+.btn:hover{
+    background: #563434;
+}
+.header .row{
+    margin-top: 70px;
+}
+.categories{
+    margin: 70px 0;
+}
+.categories .col-3{
+    text-align: center;
+    flex-basis: 30%;
+    min-width: 250px;
+    margin-bottom: 30px;
+    cursor: pointer;
+}
+
+.categories span{
+    color: #ff523b;
+}
+.categories h1{
+    text-align: center;
+    
+}
+
+.site-footer {
+  background: #f8f8f8;
+  color: #333;
+  padding: 40px 20px;
+  font-family: sans-serif;
+}
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+.footer-branding, .footer-nav, .footer-engage {
+  flex: 1 1 300px;
+  margin: 10px;
+}
+.footer-nav .nav-column {
+  margin-right: 20px;
+}
+.footer-nav h3 {
+  font-weight: bold;
+}
+.footer-nav ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-nav ul li {
+  margin-bottom: 8px;
+}
+.footer-nav ul li a {
+  text-decoration: none;
+  color: #555;
+}
+.footer-engage .download-app {
+  margin-bottom: 20px;
+}
+.newsletter-signup label {
+  display: block;
+  margin-bottom: 5px;
+}
+.newsletter-signup input {
+  padding: 8px;
+  width: calc(100% - 90px);
+  margin-right: 10px;
+}
+.newsletter-signup button {
+  padding: 8px 15px;
+}
+.footer-bottom {
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+  font-size: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+.social-trust {
+  display: flex;
+  align-items: center;
+}
+.social-icons a {
+  margin-right: 10px;
+  color: #555;
+}
+.legal a {
+  color: #777;
+  text-decoration: none;
+  margin: 0 5px;
+}
